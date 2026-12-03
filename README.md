@@ -102,8 +102,8 @@ AI for everyday people, with 55 sprint video classes, one per lesson.
 ### Learn to Code
 
 * **Full Stack Web Development:** a free, self-paced class from "never written code" to a deployed food-ordering app → [practiceprogramming](https://github.com/seyidev-ops/practiceprogramming)
-* **Software Development (Full), 24 weeks:** terminal to cloud, frontend to backend → [becomingsoftwaredev](https://github.com/seyidev-ops/becomingsoftwaredev)
-* **JavaScript & HTML Developer Guide, 16 weeks** → [jsnhtmlsoftwaredeveloprt](https://github.com/seyidev-ops/jsnhtmlsoftwaredeveloprt)
+* **Software Development (Full), 24 weeks:** terminal to cloud, frontend to backend → [thementorineschool.com/training/sd-full](https://thementorineschool.com/training/sd-full/)
+* **JavaScript & HTML Developer Guide, 16 weeks** → [thementorineschool.com/training/javascript](https://thementorineschool.com/training/javascript/)
 * **Git Masterclass** → [gitmasterclass](https://github.com/seyidev-ops/gitmasterclass)
 
 ---
