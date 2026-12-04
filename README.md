@@ -1,7 +1,7 @@
 # Hey, I'm Oluwaseyi Ashiru
 
 <p align="center">
-  <a href="https://oluwaseyiashiru.com"><img src="banner.png" alt="Oluwaseyi Ashiru, Knowledge Strategist. Knowledge should do more than inform. I work out what you need to know, put it in order, and turn it into your next step." width="100%"></a>
+  <a href="https://oluwaseyiashiru.com"><img src="banner.png" alt="Oluwaseyi Ashiru, Knowledge Strategist. Knowledge should do more than inform." width="100%"></a>
 </p>
 
 <p align="center">
