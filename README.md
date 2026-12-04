@@ -1,11 +1,12 @@
 # Hey, I'm Oluwaseyi Ashiru
 
 <p align="center">
-  <a href="https://oluwaseyiashiru.com"><img src="https://oluwaseyiashiru.com/assets/brand/linkedin-cover.png" alt="Oluwaseyi Ashiru, Applied Learning Designer. I help people act on what they know." width="100%"></a>
+  <a href="https://oluwaseyiashiru.com"><img src="banner.png" alt="Oluwaseyi Ashiru, Knowledge Strategist. Knowledge should do more than inform. I work out what you need to know, put it in order, and turn it into your next step." width="100%"></a>
 </p>
 
 <p align="center">
-<b>Turning knowing into doing: building tools, schools and websites that help people act on what they know.</b>
+<b>Knowledge Strategist. Making Knowledge Usable.</b><br>
+I work out what you need to know, put it in order, and turn it into something you can do today.
 </p>
 
 <p align="center">
@@ -13,14 +14,14 @@
 &nbsp; → &nbsp;
 <a href="https://everythingremotejob.com">Everything Remote Job</a>
 &nbsp; → &nbsp;
-<a href="https://oluwaseyiashiru.com/tools.html">DoingTools</a>
+<a href="https://oluwaseyiashiru.com/tools.html">Free tools</a>
 </p>
 
 ---
 
 ## About Me
 
-I'm an **Applied Learning Designer** and **full stack web developer**, trained in Helsinki (Finland) and with Edureka (India). I've spent 18+ years across software, sales, marketing and training, serving 14 companies and 4 NGOs, including sales and marketing work for Jumia, Konga and AliExpress.
+I'm a **Knowledge Strategist**: I identify the knowledge a problem needs, develop and organise it, and turn it into tools, learning and steps people can use. I'm also a **full stack web developer**, trained in Helsinki (Finland) and with Edureka (India). I've spent 18+ years across software, sales, marketing and training, serving 14 companies and 4 NGOs, including sales and marketing work for Jumia, Konga and AliExpress.
 
 Today I'm Lead Facilitator at **Everything Remote Job**, a facilitator at **Business Evening School**, and co-founder of **Business Play Limited** and **Ona Services Ltd**.
 
@@ -53,7 +54,7 @@ Built around the **Five-Finger Model: Capacity · Supply · Representation · Ai
 
 ### oluwaseyiashiru.com
 
-My home on the web: free first steps to act on what you know, the **Roast Room** (an AI council that argues out your business decision), **DO THIS** (a live execution experience) and speaking.
+My home on the web. Type what you're stuck on and get the knowledge, tool or step that solves it, with free tools that run right on the page, the **USE Pack**, the **Roast Room** (an AI council that argues out your business decision), **DO THIS** (a live execution experience) and speaking.
 
 → **Website:** https://oluwaseyiashiru.com · **Code:** [oluwaseyiashiru](https://github.com/seyidev-ops/oluwaseyiashiru)
 
@@ -79,7 +80,7 @@ git clone https://github.com/seyidev-ops/DoingTools.git && cd DoingTools
 | **VoiceStudio** | ElevenLabs |
 | **Freefield** | Higgsfield |
 
-→ **Repo:** [DoingTools](https://github.com/seyidev-ops/DoingTools) · **Page:** https://oluwaseyiashiru.com/tools.html
+→ **Repo:** [DoingTools](https://github.com/seyidev-ops/DoingTools)
 
 ---
 
@@ -122,9 +123,9 @@ AI for everyday people, with 55 sprint video classes, one per lesson.
 
 # My Approach to Building
 
-I work where **learning, technology and outcomes** meet. Building isn't only writing code; it's getting someone from knowing to doing.
+I work where **learning, technology and outcomes** meet. Building isn't only writing code; it's making knowledge usable for the person on the other side.
 
-**Problem → Simplify → Build → Launch → Watch people use it → Improve**
+**Problem → Knowledge need → Development → Structure → Translation → Application → Outcome**
 
 Every project I ship aims to be fast, accessible, installable where it helps (PWA), and honest about what it does with your data.
 
@@ -133,7 +134,7 @@ Every project I ship aims to be fast, accessible, installable where it helps (PW
 # What I'm Interested In
 
 ```text
-Applied Learning Design
+Knowledge Strategy
 Remote Work & Careers
 AI-powered Applications
 Open-Source Tools
@@ -190,10 +191,10 @@ Building in Public
 
 # Let's Connect
 
-Building something, hiring for remote roles, or need a course or website that gets people acting? Reach out.
+Tell me what you're stuck on. Building something, hiring for remote roles, or need a course or website that gets people acting? Reach out.
 
 <p align="left">
-<a href="https://oluwaseyiashiru.com"><img alt="Website" src="https://img.shields.io/badge/Website-14213D?style=flat&logo=googlechrome&logoColor=D4A24C"/></a>
+<a href="https://oluwaseyiashiru.com"><img alt="Website" src="https://img.shields.io/badge/Website-060D20?style=flat&logo=googlechrome&logoColor=D4A24C"/></a>
 <a href="https://wa.me/2347033134979"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white"/></a>
 <a href="mailto:info@oluwaseyiashiru.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
 <a href="https://everythingremotejob.com"><img alt="Everything Remote Job" src="https://img.shields.io/badge/Everything_Remote_Job-FF5722?style=flat"/></a>
